@@ -1,6 +1,6 @@
 This is a list of buffer names for websites, along with a recommended filetype. Please feel free to add new ones.
 
-```
+```vim
 let l:bufname=expand('%:t')
 if l:bufname =~? 'github.com'
     set ft=markdown
@@ -22,7 +22,7 @@ endif
 
 If you have other settings you think fit certain websites, feel free to suggest them here too.
 
-```
+```vim
 let l:bufname=expand('%:t')
 if l:bufname =~? 'github.com'
     colorscheme github
