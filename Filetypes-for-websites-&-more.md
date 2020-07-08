@@ -1,5 +1,6 @@
-This is a list of buffer names for websites, along with a recommended filetype. Please feel free to add new ones.
+## Filetypes for websites
 
+This is a list of buffer names for websites with a recommended filetype. Feel free to add new ones.
 ```vim
 let l:bufname=expand('%:t')
 if l:bufname =~? 'github.com'
@@ -20,6 +21,8 @@ elseif l:bufname =~? 'slack.com' || l:bufname =~? 'gitter.com'
 endif
 ```
 
+## Other site specific settings
+
 If you have other settings you think fit certain websites, feel free to suggest them here too.
 
 ```vim
@@ -28,7 +31,7 @@ if l:bufname =~? 'github.com'
     colorscheme github
 endif
 if l:bufname =~? 'slack.com' || l:bufname =~? 'gitter.com'
-    " for chat apps. Enter sents the message and deletes the buffer.
+    " for chat apps. Enter sends the message and deletes the buffer.
     " Shift enter is normal return. Insert mode by default.
     normal! i
     inoremap <CR> <Esc>:w<CR>:call firenvim#press_keys("<LT>CR>")<CR>ggdGa
