@@ -1,5 +1,7 @@
-This is a collection of websites or buffers where firenvim is either useless or broken.
+This is a collection of websites and buffers where firenvim is either useless or broken.
 It directly uses the localSettings format for convenient copying.
+
+Feel free to add selectors to exclude elements/pages that are definitely broken, and please do add a note if you are adding a more general rule.
 
 ```vim
     \ 'localSettings': {
