@@ -16,6 +16,29 @@ Feel free to add selectors to exclude elements/pages that are definitely broken,
     \ }
 ```
 
+The configuration can also be expressed in lua:
+
+```lua
+vim.g.firenvim_config = {
+  localSettings = {
+    [ [[.*]] ] = {
+      cmdline = 'firenvim',
+      priority = 0,
+      selector = 'textarea:not([readonly]):not([class="handsontableInput"]), div[role="textbox"]',
+      takeover = 'always',
+    },
+    [ [[.*notion\.so.*]] ] = {
+      priority = 9,
+      takeover = 'never',
+    },
+    [ [[.*docs\.google\.com.*]] ] = {
+      prioirty = 9,
+      takeover = 'never',
+    }
+  },
+}
+```
+
 ## Notes
 
 - Dokuwiki creates a div with the class `handsontableInput` when you edit a cell in a table
