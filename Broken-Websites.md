@@ -34,7 +34,7 @@ vim.g.firenvim_config = {
     [ [[.*docs\.google\.com.*]] ] = {
       prioirty = 9,
       takeover = 'never',
-    }
+    },
   },
 }
 ```
