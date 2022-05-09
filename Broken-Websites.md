@@ -32,7 +32,7 @@ vim.g.firenvim_config = {
       takeover = 'never',
     },
     [ [[.*docs\.google\.com.*]] ] = {
-      prioirty = 9,
+      priority = 9,
       takeover = 'never',
     },
   },
