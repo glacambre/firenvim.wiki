@@ -8,9 +8,8 @@ if l:bufname =~? 'github.com'
 elseif l:bufname =~? 'cocalc.com' || l:bufname =~? 'kaggleusercontent.com'
     set ft=python
 elseif l:bufname =~? 'localhost'
-    " Jupyter notebooks don't have any more specific buffer information. If you
-    use some other locally hosted app you want editing function in, set it
-    here.
+    " Jupyter notebooks don't have any more specific buffer information.
+    " If you use some other locally hosted app you want editing function in, set it here.
     set ft=python
 elseif l:bufname =~? 'reddit.com'
     set ft=markdown
