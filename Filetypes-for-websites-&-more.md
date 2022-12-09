@@ -28,8 +28,7 @@ If you have other settings you think fit certain websites, feel free to suggest 
 let l:bufname=expand('%:t')
 if l:bufname =~? 'github.com'
     colorscheme github
-endif
-if l:bufname =~? 'riot.im'
+elseif l:bufname =~? 'riot.im'
     " for chat apps. Enter sends the message and deletes the buffer.
     " Shift enter is normal return. Insert mode by default.
     " Note that slack and gitter probably don't respond appropriately to press_keys. Workarounds might directly call javascript functions to send the messages.
