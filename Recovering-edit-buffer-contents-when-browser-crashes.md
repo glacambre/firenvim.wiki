@@ -2,6 +2,7 @@ When you edit a field with firenvim, it creates a temporary file for nvim to use
 
 1. Find the directory for the files firenvim created for the text field. The location of this directory will vary by OS:
     - For Windows, it is in the `env:LocalAppData\Temp\firenvim` directory.
+    - On Linux/Mac, it is in `$XDG_RUNTIME_DIR/firenvim` or `$TMPDIR/firenvim` or `/tmp/firenvim`.
 2. In that directory, find the appropriate file. There will only be files there for active firenvim sessions (or crashed sessions). They all start with the host name of the web page they originate from.
 3. Recover the file in the [normal way](https://neovim.io/doc/user/recover.html#recovery), then save a copy of the file somewhere else. E.g. `:write ~/Downloads/recovered-text.txt` will work on most systems
 4. Go back to your browser, and activate firenvim on the same text area where the crash occurred. Likely, the contents will only be as current as when you started the last pre-crash session.
